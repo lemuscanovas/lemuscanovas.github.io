@@ -107,8 +107,8 @@ My research focuses on understanding the link between **atmospheric dynamics** a
 
 <div class="metrics-row">
 
-<div class="metric-box"><div class="value">31</div><div class="label">publications</div></div>
-<div class="metric-box"><div class="value">13</div><div class="label">as first author</div></div>
+<div class="metric-box"><div class="value">33</div><div class="label">publications</div></div>
+<div class="metric-box"><div class="value">14</div><div class="label">as first author</div></div>
 </div>
 
 <div class="icon-links">
@@ -123,6 +123,20 @@ My research focuses on understanding the link between **atmospheric dynamics** a
 ## Peer-Reviewed Journal Articles
 
 <ol>
+
+<li>
+<div class="pub-row"><div class="pub-content">
+<p><strong>Lemus-Canovas, M.</strong>, Brunner, M. I., Gagnani, B., Pittore, M., Zebisch, M., &amp; Crespi, A. (2026). "Spatio-temporal patterns and drivers of high-impact precipitation events in the European Alps (1961–2022)." <em>Water Resources Research</em>, 62, e2025WR042165. DOI: <a href="https://doi.org/10.1029/2025WR042165">10.1029/2025WR042165</a></p>
+<div class="pub-meta"><a href="https://doi.org/10.1029/2025WR042165" class="pill">DOI</a></div>
+</div><div class="pub-badge"><span data-badge-type="donut" data-doi="10.1029/2025WR042165" class="altmetric-embed"></span></div></div>
+</li>
+
+<li>
+<div class="pub-row"><div class="pub-content">
+<p>Díaz-Poso, A., Royé, D., <strong>Lemus-Canovas, M.</strong>, et al. (2026). "Heatwave characterization in Chile according to the Excess Heat Factor (1979–2018)." <em>Natural Hazards</em>, 122, 433. DOI: <a href="https://doi.org/10.1007/s11069-026-08188-5">10.1007/s11069-026-08188-5</a></p>
+<div class="pub-meta"><a href="https://doi.org/10.1007/s11069-026-08188-5" class="pill">DOI</a></div>
+</div><div class="pub-badge"><span data-badge-type="donut" data-doi="10.1007/s11069-026-08188-5" class="altmetric-embed"></span></div></div>
+</li>
 
 <li>
 <div class="pub-row"><div class="pub-content">
